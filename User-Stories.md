@@ -28,3 +28,8 @@ As a logged-in user,...
 * C: I want to like posts in the groups.
 * R: I want to view the number of likes on each post. 
 * D: I want to unlike posts that I am no longer interested in. 
+
+## Search Bar
+As a logged-in user,...
+* C: I want to create a search request of the group I want to join
+* R: I want to view the group I searched for. 
