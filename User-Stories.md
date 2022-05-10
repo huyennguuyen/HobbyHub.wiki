@@ -1,3 +1,8 @@
+
+## Users
+* C: As an unregistered user, I would like to sign up for an account so I can start creating groups, joining groups, as well as making posts to groups. 
+* R: As a logged-in user, I would like to see groups I have created and joined. 
+
 ## Groups
 As a logged-in user,...
 * C: I want to create different groups about my hobbies. 
