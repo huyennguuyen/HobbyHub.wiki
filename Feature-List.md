@@ -10,14 +10,14 @@
 * Logged-in users can edit and delete their groups. 
 * Logged-in users can view all groups 
 ### Posts
-* Logged-in users can only create posts for each group they made or joined. 
+* Logged-in users can create posts for each group. 
 * Logged-in users can edit and delete posts.
 * Logged-in users can view all posts of groups. 
+## Bonus Features
 ### Joining Groups
 * Logged-in users can join groups by clicking a join button 
 * Logged-in users can leave groups by clicking a leave button. 
 * Logged-in users can only create posts in the groups they have joined.
-## Bonus Features
 ### Search Bar
 * Logged-in users can search for groups they want to join 
 ### Likes
